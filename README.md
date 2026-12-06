@@ -14,7 +14,7 @@ Software engineering, backend development, databases, and AI.
 
 ### `03` Stack
 
-- **Languages:** C#, Python, JavaScript, TypeScript, Java
+- **Languages:** C, C++, C#, Java, Python, JavaScript TypeScript, HTML, CSS
 - **Frameworks:** Django, Next.js, React, Blazor, Tailwind CSS
 - **Data and tools:** PostgreSQL, SQLite, Docker, Git, Vite
 
