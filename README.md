@@ -1,12 +1,12 @@
 # Psalm Racaza
 
-BS Computer Science · Cebu Institute of Technology – University · Cebu City, Philippines
+BS Computer Science Student · Cebu Institute of Technology – University · Cebu City, Philippines
 
 <img src="https://raw.githubusercontent.com/samgwapo-123/samgwapo-123/main/assets/rule.svg" width="100" height="2" alt="">
 
 ### `01` About
 
-I'm a Computer Science student who builds web applications and software tools. I'm preparing for software development internships.
+A Computer Science student who builds web applications and software tools.
 
 ### `02` Interests
 
