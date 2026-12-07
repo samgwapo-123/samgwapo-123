@@ -2,7 +2,7 @@
 
 BS Computer Science Student · Cebu Institute of Technology – University · Cebu City, Philippines
 
-<img src="https://raw.githubusercontent.com/samgwapo-123/samgwapo-123/main/assets/rule.svg" width="100" height="2" alt="">
+<img src="https://raw.githubusercontent.com/samgwapo-123/samgwapo-123/main/assets/rule.svg" width="60" height="2" alt="">
 
 ### `01` About
 
